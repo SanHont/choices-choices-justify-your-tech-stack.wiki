@@ -1,1 +1,1 @@
-# Nuxt &
+# Mijn TechStack | Nuxt & Sanity
