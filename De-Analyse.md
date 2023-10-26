@@ -47,3 +47,6 @@ Ondanks de voordelen zijn er ook enkele nadelen om in overweging te nemen:
 Door Nuxt & Sanity als TechStack te nemen kunnen gebruikers genieten van een snelle, responsive en een goede user experience. Terwijl developers kunnen genieten van een goede documentatie, components en flexibiliteit. Content beheerders kunnen gemakkelijk de inhoud beheren en bewerken met behulp van de CMS (Sanity)
 
 ## Bronnen
+* https://chat.openai.com/
+* https://nuxt.com/
+* https://www.sanity.io/
